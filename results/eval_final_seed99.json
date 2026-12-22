@@ -1,0 +1,525 @@
+{
+ "manuscripts": 40,
+ "panels": 370,
+ "plants": 62,
+ "detected_medium_or_high": 49,
+ "recall": 0.79,
+ "only_low": 3,
+ "per_kind": {
+  "exact": [
+   6,
+   6,
+   0
+  ],
+  "hflip": [
+   6,
+   6,
+   0
+  ],
+  "vflip": [
+   5,
+   5,
+   0
+  ],
+  "rot90": [
+   5,
+   5,
+   0
+  ],
+  "rot180": [
+   5,
+   5,
+   0
+  ],
+  "crop": [
+   5,
+   3,
+   0
+  ],
+  "crop_scale": [
+   5,
+   5,
+   0
+  ],
+  "contrast": [
+   5,
+   3,
+   1
+  ],
+  "gamma": [
+   5,
+   4,
+   0
+  ],
+  "scale": [
+   5,
+   4,
+   1
+  ],
+  "combo": [
+   5,
+   3,
+   1
+  ],
+  "clone": [
+   5,
+   0,
+   0
+  ]
+ },
+ "false_positives": {
+  "high": 0,
+  "medium": 0,
+  "low": 4
+ },
+ "files_with_fp": {
+  "high": 0,
+  "medium": 0
+ },
+ "clean_files": 10,
+ "clean_files_flagged": 0,
+ "seconds_total": 26.1,
+ "fp_examples": [],
+ "per_file": [
+  {
+   "file": "ms01.pdf",
+   "plants": 3,
+   "found": 3,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.69
+  },
+  {
+   "file": "ms02.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.79
+  },
+  {
+   "file": "ms03.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "seconds": 0.83
+  },
+  {
+   "file": "ms04.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 1.73
+  },
+  {
+   "file": "ms05.pdf",
+   "plants": 1,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 1.02
+  },
+  {
+   "file": "ms06.pdf",
+   "plants": 2,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.24
+  },
+  {
+   "file": "ms07.pdf",
+   "plants": 3,
+   "found": 3,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.92
+  },
+  {
+   "file": "ms08.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.38
+  },
+  {
+   "file": "ms09.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.27
+  },
+  {
+   "file": "ms10.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "seconds": 0.35
+  },
+  {
+   "file": "ms11.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 1.05
+  },
+  {
+   "file": "ms12.pdf",
+   "plants": 3,
+   "found": 3,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.46
+  },
+  {
+   "file": "ms13.pdf",
+   "plants": 1,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.81
+  },
+  {
+   "file": "ms14.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.33
+  },
+  {
+   "file": "ms15.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.37
+  },
+  {
+   "file": "ms16.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.31
+  },
+  {
+   "file": "ms17.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.74
+  },
+  {
+   "file": "ms18.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.6
+  },
+  {
+   "file": "ms19.pdf",
+   "plants": 3,
+   "found": 3,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.82
+  },
+  {
+   "file": "ms20.pdf",
+   "plants": 2,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.6
+  },
+  {
+   "file": "ms21.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.54
+  },
+  {
+   "file": "ms22.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.18
+  },
+  {
+   "file": "ms23.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.27
+  },
+  {
+   "file": "ms24.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.81
+  },
+  {
+   "file": "ms25.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.37
+  },
+  {
+   "file": "ms26.pdf",
+   "plants": 2,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.88
+  },
+  {
+   "file": "ms27.pdf",
+   "plants": 3,
+   "found": 2,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.7
+  },
+  {
+   "file": "ms28.pdf",
+   "plants": 2,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.34
+  },
+  {
+   "file": "ms29.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 1.03
+  },
+  {
+   "file": "ms30.pdf",
+   "plants": 1,
+   "found": 1,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.64
+  },
+  {
+   "file": "ms31.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "seconds": 0.84
+  },
+  {
+   "file": "ms32.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 1.07
+  },
+  {
+   "file": "ms33.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.61
+  },
+  {
+   "file": "ms34.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.68
+  },
+  {
+   "file": "ms35.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "seconds": 1.03
+  },
+  {
+   "file": "ms36.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.39
+  },
+  {
+   "file": "ms37.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.61
+  },
+  {
+   "file": "ms38.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.49
+  },
+  {
+   "file": "ms39.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.55
+  },
+  {
+   "file": "ms40.pdf",
+   "plants": 0,
+   "found": 0,
+   "fp": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "seconds": 0.69
+  }
+ ]
+}
